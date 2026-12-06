@@ -1,0 +1,38 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:focus-visible {
+    outline: 2px solid #000;
+    outline-offset: 2px;
+}
+
+.catalog {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px; 
+}
+
+.card {
+    border: 1px solid #000;
+}
+
+@media (min-width: 768px) {
+    .catalog {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1280px) {
+    .catalog {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
